@@ -1,0 +1,30 @@
+{
+  "aviso_geral": "Bem-vindo ao JUNY VPN! Novos servidores adicionados.",
+  "versao_app": "1.0",
+  "servidores": [
+    {
+      "id": 1,
+      "nome": "Brasil - São Paulo 01",
+      "bandeira": "BR",
+      "tipo": "normal",
+      "ip_host": "br1.seuservidor.com",
+      "porta": "443",
+      "usuario": "junyfree",
+      "senha": "123",
+      "config_ovpn": "COLE_AQUI_O_CONTEUDO_DO_OVPN_OU_LINK_RAW",
+      "ativo": true
+    },
+    {
+      "id": 2,
+      "nome": "EUA - Miami VIP 01",
+      "bandeira": "US",
+      "tipo": "premium",
+      "ip_host": "us1.seuservidor.com",
+      "porta": "443",
+      "usuario": "junyvip",
+      "senha": "456",
+      "config_ovpn": "COLE_AQUI_O_CONTEUDO_DO_OVPN_OU_LINK_RAW",
+      "ativo": true
+    }
+  ]
+}
